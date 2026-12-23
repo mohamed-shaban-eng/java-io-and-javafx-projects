@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="javafx_simple_calculator.jnlp">
+  <information>
+    <title>javafx_simple_calculator</title>
+    <vendor>mohamed</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="javafx_simple_calculator.jar" size="3621" download="eager" />
+  </resources>
+  <jfx:javafx-desc  width="800" height="600" main-class="Javafx_simple_calculator.Javafx_simple_calculator"  name="javafx_simple_calculator" />
+  <update check="always"/>
+</jnlp>
